@@ -2,6 +2,14 @@
 
 A Flutter research prototype that submits an image to an external service and presents the returned result alongside previous submissions.
 
+## Screen previews
+
+These previews were reconstructed from the Flutter widgets and bundled assets. Spacing and typography may differ on a device.
+
+| [Splash](lib/modules/splash/splash_screen.dart) | [Image selection](lib/modules/upload/upload_screen.dart) |
+| :---: | :---: |
+| <img src="docs/screens/splash_screen.png" width="235" alt="Splash"> | <img src="docs/screens/upload_screen.png" width="235" alt="Image selection"> |
+
 ## How it works
 
 The upload flow sends a multipart image using Dio. Firebase handles accounts, and the result and history screens use Firestore records associated with the user. Classification depends on a separate server.
