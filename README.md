@@ -2,6 +2,19 @@
 
 A Flutter research prototype that submits an image to an external service and presents the returned result alongside previous submissions.
 
+## App designs
+
+[View the COVID-19 Detector case study on Behance](https://www.behance.net/gallery/122076961/Covid19-Detector) by Ahmed Dabash. Select a design to see it at full size.
+
+[![COVID-19 Detector interface design 1](docs/behance/01.png)](docs/behance/01.png)
+
+[![COVID-19 Detector interface design 2](docs/behance/02.png)](docs/behance/02.png)
+
+[![COVID-19 Detector interface design 3](docs/behance/03.png)](docs/behance/03.png)
+
+<details>
+<summary>Code-based previews with sample data</summary>
+
 ## Screen previews
 
 These previews were reconstructed from the Flutter widgets and bundled assets. Spacing and typography may differ on a device.
@@ -9,6 +22,8 @@ These previews were reconstructed from the Flutter widgets and bundled assets. S
 | [Splash](lib/modules/splash/splash_screen.dart) | [Image selection](lib/modules/upload/upload_screen.dart) |
 | :---: | :---: |
 | <img src="docs/screens/splash_screen.png" width="235" alt="Splash"> | <img src="docs/screens/upload_screen.png" width="235" alt="Image selection"> |
+
+</details>
 
 ## How it works
 
